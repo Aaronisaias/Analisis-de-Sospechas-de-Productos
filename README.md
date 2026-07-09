@@ -1,136 +1,222 @@
-📊 Análisis de Ventas de Productos con Python, Pandas y Power BI
+# 📊 Análisis de Ventas y Rentabilidad de Productos
 
-📌 Descripción del Proyecto
-
-Este proyecto realiza un análisis de datos de ventas de productos para responder a una pregunta importante del negocio:
-
-¿Por qué existen muchas ventas pero las ganancias son bajas?
-
-Para resolverlo se utilizaron Python, Pandas y Power BI, permitiendo limpiar los datos, analizarlos y visualizar patrones importantes dentro de la información.
-
-El análisis permitió descubrir que los descuentos altos y los costos unitarios elevados reducen significativamente las ganancias, incluso cuando el volumen de ventas es alto.
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
 ---
 
-🧰 Tecnologías Utilizadas
+# 📖 Descripción
 
-- Python
-- Pandas
-- Power BI
-- Archivos CSV, XLSX
-- Git y GitHub
+Las organizaciones suelen evaluar su desempeño comercial a partir del volumen de ventas. Sin embargo, un elevado nivel de facturación no siempre se traduce en una mayor rentabilidad.
 
-Estas herramientas fueron utilizadas para:
+Este proyecto desarrolla un análisis integral de datos para identificar los factores que reducen las ganancias, analizando la relación entre ventas, descuentos, costos y margen de beneficio.
 
-- Limpieza de datos
-- Transformación de información
-- Análisis exploratorio
-- Visualización de resultados
-- Subir Proyecto a la Nube (Repositorio)
+Mediante Python, Pandas y Power BI se transforman datos comerciales en información estratégica para apoyar la toma de decisiones.
 
 ---
 
-📁 Estructura del Dataset
+# 🎯 Problema de Negocio
 
-El dataset contiene registros de ventas con las siguientes columnas:
+Una empresa detectó que, a pesar de registrar un alto volumen de ventas, la rentabilidad obtenida era considerablemente inferior a la esperada.
 
-Columna| Descripción
-Producto| Nombre del producto
-Categoría| Categoría del producto
-Región| Región donde se realizó la venta
-Cantidad| Número de unidades vendidas
-Costo_Unitario| Costo de producción de cada unidad
-Descuento| Descuento aplicado a la venta
-Ventas| Ingresos totales por ventas
-Ganancia| Ganancia obtenida
-Margen| Porcentaje de margen de ganancia
+Este proyecto busca responder preguntas como:
+
+- ¿Qué productos generan mayores ingresos?
+- ¿Qué categorías presentan menor margen de ganancia?
+- ¿Cómo afectan los descuentos a la rentabilidad?
+- ¿Qué impacto tienen los costos unitarios?
+- ¿Qué oportunidades existen para optimizar el beneficio?
 
 ---
 
-🧹 Limpieza y Preparación de Datos (Python y Pandas)
+# 🎯 Objetivos
 
-Antes del análisis, los datos fueron limpiados para garantizar su calidad.
-
-Pasos realizados:
-
-- Eliminación de columnas innecesarias
-- Eliminación de registros duplicados
-- Conversión de datos a formato numérico
-- Limpieza de textos
-- Eliminación de valores faltantes
+- Analizar el comportamiento de las ventas.
+- Identificar factores que afectan la rentabilidad.
+- Detectar categorías y regiones con menor margen.
+- Evaluar el impacto de descuentos y costos.
+- Generar información útil para apoyar decisiones comerciales.
 
 ---
 
-📊 Análisis de Datos
+# 🛠 Tecnologías Utilizadas
 
-Con Pandas se analizaron diferentes variables del dataset para entender el comportamiento de las ventas.
-
-Preguntas analizadas
-
-- ¿Qué categorías generan más ventas?
-- ¿Qué regiones venden más productos?
-- ¿Por qué las ganancias son bajas a pesar de las ventas altas?
-- ¿Cómo afectan los descuentos y los costos unitarios a las ganancias?
-
----
-
-🔎 Hallazgos Principales
-
-El análisis reveló varios puntos importantes:
-
-- Muchos productos tienen alto volumen de ventas
-- Sin embargo, los descuentos elevados reducen significativamente los ingresos
-- Además, los costos unitarios altos disminuyen el margen de ganancia
-
-Esto provoca que:
-
-«Tener muchas ventas no necesariamente significa tener muchas ganancias.»
-
-La combinación de descuentos altos + costos unitarios elevados explica por qué las ganancias finales son bajas.
+| Categoría | Tecnologías |
+|-----------|-------------|
+| Lenguaje | Python |
+| Librerías | Pandas |
+| Visualización | Power BI |
+| Fuente de Datos | CSV · Excel |
+| Control de Versiones | Git · GitHub |
 
 ---
 
-📈 Visualización en Power BI
+# ⚙️ Metodología de Trabajo
 
-Se creó un dashboard en Power BI para visualizar los datos de manera clara e interactiva.
+## 1. Ingesta de Datos
 
-Las visualizaciones incluyen:
-
-- Promedio de Margen por Categoria
-- Promedio de Margen por Region
-- Promedio de Margen y Promedio de Descuento por Producto
-- Promedio de Margen y Promedio de Costo_Unitario por Producto
+- Carga del conjunto de datos.
+- Validación de registros.
+- Revisión de calidad.
 
 ---
 
-🖼 Captura del Dashboard
+## 2. Limpieza y Transformación
+
+Durante esta etapa se realizaron:
+
+- Eliminación de registros duplicados.
+- Tratamiento de valores nulos.
+- Conversión de tipos de datos.
+- Limpieza de texto.
+- Normalización de variables.
+
+---
+
+## 3. Análisis Exploratorio (EDA)
+
+Se analizaron variables relacionadas con:
+
+- Productos.
+- Categorías.
+- Regiones.
+- Ventas.
+- Costos unitarios.
+- Descuentos.
+- Ganancias.
+- Márgenes de rentabilidad.
+
+---
+
+## 4. Visualización
+
+Se desarrolló un dashboard interactivo en Power BI para representar gráficamente los indicadores más importantes del análisis.
+
+---
+
+# 📊 KPIs Analizados
+
+- Ventas Totales.
+- Ganancia Total.
+- Margen Promedio.
+- Descuento Promedio.
+- Costo Unitario Promedio.
+- Rentabilidad por Categoría.
+- Rentabilidad por Región.
+- Productos con Mayor Facturación.
+- Productos con Menor Margen.
+
+---
+
+# 📈 Principales Hallazgos
+
+El análisis permitió identificar que:
+
+- Un elevado volumen de ventas no garantiza una alta rentabilidad.
+- Los descuentos excesivos reducen significativamente el margen de beneficio.
+- Los productos con mayores costos unitarios presentan menor rentabilidad.
+- Algunas categorías mantienen altos niveles de facturación con ganancias reducidas.
+
+---
+
+# 💡 Insight Principal
+
+> La rentabilidad depende tanto del volumen de ventas como del equilibrio entre precios, descuentos y costos operativos. Analizar únicamente los ingresos puede conducir a decisiones comerciales equivocadas.
+
+---
+
+# 📈 Dashboard
+
+## Visualización Principal
 
 ![Dashboard](GraficoVisual.png)
 
 ---
 
-📦 Resultados del Proyecto
+# 📂 Estructura del Proyecto
 
-Este proyecto demuestra cómo el análisis de datos permite:
+```text
+Analisis-de-Ventas/
 
-- Detectar problemas de rentabilidad
-- Identificar factores que afectan las ganancias
-- Tomar mejores decisiones basadas en datos
-- Visualizar información compleja de forma clara
-
----
-
-🚀 Conclusión
-
-El análisis mostró que el problema principal no era la falta de ventas, sino:
-
-- Descuentos excesivos
-- Costos unitarios elevados
-
-Reducir estos factores puede mejorar significativamente el margen de ganancia del negocio.
+│── data/
+│── ventas.csv
+│── ventas.xlsx
+│── analysis.py
+│── GraficoVisual.png
+│── README.md
+│── LICENSE
+```
 
 ---
 
-👨‍💻 Autor
+# 💼 Valor para el Negocio
 
-Proyecto realizado como práctica de Análisis de Datos utilizando Python, Pandas y Power BI.
+Este análisis permite:
+
+- Detectar productos poco rentables.
+- Optimizar políticas de descuentos.
+- Mejorar estrategias de precios.
+- Incrementar el margen de beneficio.
+- Priorizar decisiones comerciales basadas en datos.
+
+---
+
+# 🚀 Cómo Ejecutar el Proyecto
+
+## Clonar el repositorio
+
+```bash
+git clone https://github.com/Aaronisaias/Analisis-de-Ventas.git
+```
+
+## Instalar dependencias
+
+```bash
+pip install pandas openpyxl
+```
+
+## Ejecutar el análisis
+
+```bash
+python analysis.py
+```
+
+El proceso realiza automáticamente:
+
+- Carga de datos.
+- Limpieza.
+- Transformación.
+- Análisis exploratorio.
+- Preparación de datos para Power BI.
+
+---
+
+# 🔮 Próximas Mejoras
+
+- Automatización del pipeline ETL.
+- Integración con SQL Server.
+- Dashboard interactivo con filtros avanzados.
+- Modelos predictivos de ventas.
+- Reportes automáticos para la gerencia.
+
+---
+
+# 📌 Conclusión
+
+Este proyecto demuestra cómo el análisis de datos permite comprender el verdadero desempeño comercial de una organización, identificando los factores que afectan la rentabilidad y proporcionando información útil para optimizar la estrategia de ventas.
+
+La combinación de Python, Pandas y Power BI facilita transformar datos operativos en conocimiento estratégico para la toma de decisiones.
+
+---
+
+# 👨‍💻 Autor
+
+**Aaron Isaías Medina**
+
+**Analista de Datos | SQL | Python | ETL | Power BI | Automatización | Business Intelligence**
+
+📧 **Disponible para oportunidades como Analista de Datos Junior**
